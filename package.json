@@ -1,0 +1,13 @@
+{
+  "name": "party-game-base",
+  "version": "1.0.0",
+  "description": "Party game multiplayer con Host e Controller",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}
